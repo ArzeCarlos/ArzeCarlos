@@ -9,7 +9,6 @@
 {
 
 - 👂 `My name is`: **Carlos Arze**,
-- 👩 `Pronouns`: **He/Him**,
 - ⚡ `I'm`: **25 years old**,
 - 🌱 `I’m currently learning`: **Data science related tools**,
 - ❤️ `I love`: **Running & Biking** ,
