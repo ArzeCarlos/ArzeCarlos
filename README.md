@@ -10,7 +10,7 @@
 
 - 👂 `My name is`: **Carlos Arze**,
 - ⚡ `I'm`: **26 years old**,
-- 🌱 `I’m currently learning`: **Data science AI engineering related tools**,
+- 🌱 `I’m currently learning`: **Data science and AI engineering related tools**,
 - ❤️ `I love`: **Running & Biking** ,
 - 💻 `Favorite lang`: **Python & TypeScript**
 
