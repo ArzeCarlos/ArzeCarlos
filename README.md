@@ -9,8 +9,8 @@
 {
 
 - 👂 `My name is`: **Carlos Arze**,
-- ⚡ `I'm`: **25 years old**,
-- 🌱 `I’m currently learning`: **Data science related tools**,
+- ⚡ `I'm`: **26 years old**,
+- 🌱 `I’m currently learning`: **Data science AI engineering related tools**,
 - ❤️ `I love`: **Running & Biking** ,
 - 💻 `Favorite lang`: **Python & TypeScript**
 
